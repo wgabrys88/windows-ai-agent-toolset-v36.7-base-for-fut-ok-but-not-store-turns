@@ -94,7 +94,7 @@ from typing import Final
 # ---------------------------------------------------------------------------
 
 _CALIBRATION: Final[bool] = True  # Set False for production
-_CAL_PERSIST_ACTIONS: Final[bool] = False  # If True, accumulate marks across turns (calibration only)
+_CAL_PERSIST_ACTIONS: Final[bool] = True  # If True, accumulate marks across turns (calibration only)
 _CAL_ACTIONS_FILE: Final[Path] = Path(__file__).with_name("cal_actions.json")
 
 # Simple calibration reference circle (0–1000 coords)
@@ -941,3 +941,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
